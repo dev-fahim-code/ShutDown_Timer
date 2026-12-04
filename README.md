@@ -31,20 +31,20 @@ No installation. No admin rights. One `.bat` file.
 
 ## 🚀 Usage
 
-1. Download `ShutdownTimer.bat`.
+1. Download `Windows_Shutdown_Timer_v_2.1.bat`.
 2. Double-click it.
 3. Pick an option from the menu.
 
 ### Command line
 
 ```bat
-ShutdownTimer.bat 45                   :: shutdown in 45 minutes
-ShutdownTimer.bat 1h30m restart        :: restart in 1 hour 30 minutes
-ShutdownTimer.bat at 11:30pm sleep     :: sleep at 11:30 PM
-ShutdownTimer.bat status               :: show the active timer
-ShutdownTimer.bat cancel               :: cancel the active timer
-ShutdownTimer.bat help                 :: show usage
-ShutdownTimer.bat version              :: show the version
+Windows_Shutdown_Timer_v_2.1.bat 45                   :: shutdown in 45 minutes
+Windows_Shutdown_Timer_v_2.1.bat 1h30m restart        :: restart in 1 hour 30 minutes
+Windows_Shutdown_Timer_v_2.1.bat at 11:30pm sleep     :: sleep at 11:30 PM
+Windows_Shutdown_Timer_v_2.1.bat status               :: show the active timer
+Windows_Shutdown_Timer_v_2.1.bat cancel               :: cancel the active timer
+Windows_Shutdown_Timer_v_2.1.bat help                 :: show usage
+Windows_Shutdown_Timer_v_2.1.bat version              :: show the version
 ```
 
 Actions: `shutdown` `restart` `sleep` `hibernate` `lock` `logoff`
@@ -59,7 +59,7 @@ If you leave the action out, your **default action** from Settings is used (`shu
 | Shutdown, Restart | Windows itself (`shutdown /t`) | ✅ Yes |
 | Sleep, Hibernate, Lock, Log off | A small hidden PowerShell helper | ✅ Yes (not through log off or reboot) |
 
-To cancel, run the script again and choose **Active timer → Cancel**, press **C** on the countdown screen, or run `ShutdownTimer.bat cancel`.
+To cancel, run the script again and choose **Active timer → Cancel**, press **C** on the countdown screen, or run `Windows_Shutdown_Timer_v_2.1.bat cancel`.
 
 ---
 
@@ -102,7 +102,7 @@ The script writes a small helper to `%APPDATA%\DevFahimShutdownTimer` for time c
 ## 📝 Changelog
 
 **v2.1**
-- Added a version number (shown in the banner and with `ShutdownTimer.bat version`)
+- Added a version number (shown in the banner and with `Windows_Shutdown_Timer_v_2.1.bat version`)
 - New settings: default action, ask-before-starting toggle, reset all settings
 
 **v2.0**
@@ -119,4 +119,4 @@ GitHub: [github.com/dev-fahim-code](https://github.com/dev-fahim-code)
 
 ## 📄 License
 
-Add a `LICENSE` file (MIT is a common choice for scripts) and mention it here.
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file.
